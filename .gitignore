@@ -1,0 +1,17 @@
+ecomBE/obj/
+ecomBE/ecomBE.Infrastructure/obj/
+ecomBE/ecomBE.Domain/obj/
+ecomBE/ecomBE.csproj.user
+ecomBE.Application/bin/
+ecomBE.Application/obj/
+ecomBE.Core/bin/
+ecomBE.Core/obj/
+ecomBE.Infrastructure/bin/
+ecomBE.Infrastructure/obj/
+ecomBE.Tests/bin/
+ecomBE.Tests/obj/
+ecomBE.WebAPI/bin/
+ecomBE.WebAPI/obj/
+ecomBE/.vs/
+ecomBE/ecomBE.Application/obj/
+ecomBE/

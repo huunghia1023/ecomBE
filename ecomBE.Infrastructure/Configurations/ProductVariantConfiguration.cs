@@ -11,6 +11,11 @@ namespace ecomBE.Infrastructure.Configurations
 {
     public class ProductVariantConfiguration: IEntityTypeConfiguration<ProductVariant>
     {
+        /// <summary>
+        /// Configures the ProductVariant entity mapping for Entity Framework Core
+        /// Sets up relationship with Product, unique SKU constraints, and data types
+        /// Defines default values, indexes, and row versioning for variant tracking
+        /// </summary>
         public void Configure(EntityTypeBuilder<ProductVariant> builder)
         {
             builder.ToTable("ProductVariants");

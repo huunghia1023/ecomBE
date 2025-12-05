@@ -11,6 +11,11 @@ namespace ecomBE.Infrastructure.Configurations
 {
     public class ProductImageConfiguration : IEntityTypeConfiguration<ProductImage>
     {
+        /// <summary>
+        /// Configures the ProductImage entity mapping for Entity Framework Core
+        /// Sets up relationship with Product entity and cascade delete behavior
+        /// Defines field constraints, default values, and composite indexes for image ordering
+        /// </summary>
         public void Configure(EntityTypeBuilder<ProductImage> builder)
         {
             builder.ToTable("ProductImages");

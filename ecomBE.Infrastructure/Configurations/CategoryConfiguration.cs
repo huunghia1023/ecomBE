@@ -11,6 +11,11 @@ namespace ecomBE.Infrastructure.Configurations
 {
     public class CategoryConfiguration : IEntityTypeConfiguration<Category>
     {
+        /// <summary>
+        /// Configures the Category entity mapping for Entity Framework Core
+        /// Sets up hierarchical self-referencing relationship and table constraints
+        /// Defines unique indexes, field lengths, and default values for categories
+        /// </summary>
         public void Configure(EntityTypeBuilder<Category> builder)
         {
             builder.ToTable("Categories");

@@ -11,6 +11,11 @@ namespace ecomBE.Infrastructure.Configurations
 {
     public class ProductConfiguration : IEntityTypeConfiguration<Product>
     {
+        /// <summary>
+        /// Configures the Product entity mapping for Entity Framework Core
+        /// Sets up table structure, constraints, indexes, and default values
+        /// Defines relationships with Category, ProductVariant, and ProductImage entities
+        /// </summary>
         public void Configure(EntityTypeBuilder<Product> builder)
         {
             builder.ToTable("Products");
